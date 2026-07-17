@@ -1,0 +1,2 @@
+# OSTPracticals
+Practicals for college
